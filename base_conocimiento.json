@@ -1,0 +1,329 @@
+{
+  "reglas": [
+    {
+      "id": "R1",
+      "antecedentes": ["Fiebre", "Tos"],
+      "consecuente": "Infeccion_Respiratoria"
+    },
+    {
+      "id": "R2",
+      "antecedentes": ["Infeccion_Respiratoria", "Dificultad_Respiratoria"],
+      "consecuente": "Neumonia"
+    },
+    {
+      "id": "R3",
+      "antecedentes": ["Dolor_Muscular", "Fiebre"],
+      "consecuente": "Gripe"
+    },
+    {
+      "id": "R4",
+      "antecedentes": ["Tos", "Dolor_Garganta", "Fiebre"],
+      "consecuente": "Infeccion_Viral"
+    },
+    {
+      "id": "R5",
+      "antecedentes": ["Infeccion_Viral", "Congestion_Nasal"],
+      "consecuente": "Resfriado_Comun"
+    },
+    {
+      "id": "R6",
+      "antecedentes": ["Infeccion_Viral", "Conjuntivitis"],
+      "consecuente": "Adenovirus"
+    },
+    {
+      "id": "R7",
+      "antecedentes": ["Fiebre_Alta", "Erupciones_Piel"],
+      "consecuente": "Infeccion_Exantematica"
+    },
+    {
+      "id": "R8",
+      "antecedentes": ["Infeccion_Exantematica", "Malestar_General"],
+      "consecuente": "Sarampion"
+    },
+    {
+      "id": "R9",
+      "antecedentes": ["Infeccion_Exantematica", "Dolor_Articulaciones"],
+      "consecuente": "Rubeola"
+    },
+    {
+      "id": "R10",
+      "antecedentes": ["Dolor_Abdominal", "Diarrea", "Nauseas"],
+      "consecuente": "Gastroenteritis"
+    },
+    {
+      "id": "R11",
+      "antecedentes": ["Gastroenteritis", "Fiebre"],
+      "consecuente": "Gastroenteritis_Viral"
+    },
+    {
+      "id": "R12",
+      "antecedentes": ["Gastroenteritis", "Heces_Sanguinolentas"],
+      "consecuente": "Disenteria"
+    },
+    {
+      "id": "R13",
+      "antecedentes": ["Sed_Excesiva", "Miccion_Frecuente", "Fatiga"],
+      "consecuente": "Poliuria_Polidipsia"
+    },
+    {
+      "id": "R14",
+      "antecedentes": ["Poliuria_Polidipsia", "Perdida_Peso", "Hiperglucemia"],
+      "consecuente": "Diabetes_Tipo_1"
+    },
+    {
+      "id": "R15",
+      "antecedentes": ["Poliuria_Polidipsia", "Sobrepeso"],
+      "consecuente": "Diabetes_Tipo_2"
+    },
+    {
+      "id": "R16",
+      "antecedentes": ["Mareos", "Debilidad", "Palides"],
+      "consecuente": "Hipovolemia"
+    },
+    {
+      "id": "R17",
+      "antecedentes": ["Hipovolemia", "Taquicardia"],
+      "consecuente": "Shock_Hipovolemico"
+    },
+    {
+      "id": "R18",
+      "antecedentes": ["Infeccion_Respiratoria", "Hipoxia"],
+      "consecuente": "Insuficiencia_Respiratoria"
+    },
+    {
+      "id": "R19",
+      "antecedentes": ["Insuficiencia_Respiratoria", "Cianosis"],
+      "consecuente": "Hipoxemia_Severa"
+    },
+    {
+      "id": "R20",
+      "antecedentes": ["Dolor_Pecho", "Disnea"],
+      "consecuente": "Insuficiencia_Cardiaca"
+    },
+    {
+      "id": "R21",
+      "antecedentes": ["Insuficiencia_Cardiaca", "Edema_Periferico"],
+      "consecuente": "Insuficiencia_Cardiaca_Descompensada"
+    },
+    {
+      "id": "R22",
+      "antecedentes": ["Dolor_Pecho", "Presion_Toraxica"],
+      "consecuente": "Angina_Pectoris"
+    },
+    {
+      "id": "R23",
+      "antecedentes": ["Angina_Pectoris", "Arritmia"],
+      "consecuente": "Sindrome_Coronario"
+    },
+    {
+      "id": "R24",
+      "antecedentes": ["Fiebre", "Rigidez_Cuello"],
+      "consecuente": "Meningitis_Presunta"
+    },
+    {
+      "id": "R25",
+      "antecedentes": ["Meningitis_Presunta", "Fotofobia"],
+      "consecuente": "Meningitis_Viral"
+    },
+    {
+      "id": "R26",
+      "antecedentes": ["Meningitis_Presunta", "Petequias"],
+      "consecuente": "Meningitis_Bacteriana"
+    },
+    {
+      "id": "R27",
+      "antecedentes": ["Dolor_Cabeza", "Fiebre", "Confusion"],
+      "consecuente": "Encefalitis_Presunta"
+    },
+    {
+      "id": "R28",
+      "antecedentes": ["Encefalitis_Presunta", "Convulsiones"],
+      "consecuente": "Encefalitis"
+    },
+    {
+      "id": "R29",
+      "antecedentes": ["Picor_Piel", "Erupciones_Piel", "Lesiones_Vesiculares"],
+      "consecuente": "Varicela"
+    },
+    {
+      "id": "R30",
+      "antecedentes": ["Varicela", "Dolor_Extremidades"],
+      "consecuente": "Varicela_Complicada"
+    },
+    {
+      "id": "R31",
+      "antecedentes": ["Fiebre", "Otalgia", "Supuracion_Oido"],
+      "consecuente": "Otitis_Media"
+    },
+    {
+      "id": "R32",
+      "antecedentes": ["Otitis_Media", "Hipoacusia"],
+      "consecuente": "Otitis_Media_Supurativa"
+    },
+    {
+      "id": "R33",
+      "antecedentes": ["Dolor_Garganta", "Amigdalas_Inflamadas", "Exudado"],
+      "consecuente": "Faringitis"
+    },
+    {
+      "id": "R34",
+      "antecedentes": ["Faringitis", "Fiebre_Alta"],
+      "consecuente": "Faringitis_Bacteriana"
+    },
+    {
+      "id": "R35",
+      "antecedentes": ["Vomito", "Dolor_Abdominal", "Constipacion"],
+      "consecuente": "Obstruccion_Intestinal_Presunta"
+    },
+    {
+      "id": "R36",
+      "antecedentes": ["Obstruccion_Intestinal_Presunta", "Distension_Abdominal"],
+      "consecuente": "Obstruccion_Intestinal"
+    },
+    {
+      "id": "R37",
+      "antecedentes": ["Ictericia", "Dolor_Abdominal", "Nauseas"],
+      "consecuente": "Hepatitis_Presunta"
+    },
+    {
+      "id": "R38",
+      "antecedentes": ["Hepatitis_Presunta", "Heces_Claras"],
+      "consecuente": "Hepatitis_Viral"
+    },
+    {
+      "id": "R39",
+      "antecedentes": ["Hepatitis_Presunta", "Antecedente_Transfusion"],
+      "consecuente": "Hepatitis_B_o_C"
+    },
+    {
+      "id": "R40",
+      "antecedentes": ["Fiebre", "Tos_Persistente", "Perdida_Peso"],
+      "consecuente": "Infeccion_Pulmonar_Cronica"
+    },
+    {
+      "id": "R41",
+      "antecedentes": ["Infeccion_Pulmonar_Cronica", "Hemoptisis"],
+      "consecuente": "Tuberculosis"
+    },
+    {
+      "id": "R42",
+      "antecedentes": ["Infeccion_Pulmonar_Cronica", "Cavitaciones"],
+      "consecuente": "Tuberculosis_Cavitaria"
+    },
+    {
+      "id": "R43",
+      "antecedentes": ["Fiebre", "Sudoracion_Nocturna", "Linfadenopatia"],
+      "consecuente": "Linfadenitis"
+    },
+    {
+      "id": "R44",
+      "antecedentes": ["Linfadenitis", "Supuracion"],
+      "consecuente": "Linfadenitis_Supurativa"
+    },
+    {
+      "id": "R45",
+      "antecedentes": ["Fiebre", "Escalofrios", "Sudoracion"],
+      "consecuente": "Bacteremia_Presunta"
+    },
+    {
+      "id": "R46",
+      "antecedentes": ["Bacteremia_Presunta", "Hipotension"],
+      "consecuente": "Sepsis"
+    },
+    {
+      "id": "R47",
+      "antecedentes": ["Sepsis", "Disfuncion_Multiorganica"],
+      "consecuente": "Sepsis_Severa"
+    },
+    {
+      "id": "R48",
+      "antecedentes": ["Disnea", "Ortopnea", "Insuficiencia_Cardiaca"],
+      "consecuente": "Edema_Pulmonar"
+    },
+    {
+      "id": "R49",
+      "antecedentes": ["Edema_Pulmonar", "Cardiomegalia"],
+      "consecuente": "Edema_Pulmonar_Cardiogenico"
+    },
+    {
+      "id": "R50",
+      "antecedentes": ["Fiebre", "Tos", "Perdida_Peso", "Sudoracion"],
+      "consecuente": "Tuberculosis_Pulmonar"
+    },
+    {
+      "id": "R51",
+      "antecedentes": ["Debilidad", "Temblores", "Confusion_Mental"],
+      "consecuente": "Hipoglucemia"
+    },
+    {
+      "id": "R52",
+      "antecedentes": ["Hipoglucemia", "Perdida_Conciencia"],
+      "consecuente": "Shock_Hipoglucemico"
+    },
+    {
+      "id": "R53",
+      "antecedentes": ["Convulsiones", "Espasmos_Musculares"],
+      "consecuente": "Epilepsia_Presunta"
+    },
+    {
+      "id": "R54",
+      "antecedentes": ["Epilepsia_Presunta", "Perdida_Conciencia"],
+      "consecuente": "Crisis_Tonico_Clonica"
+    },
+    {
+      "id": "R55",
+      "antecedentes": ["Fiebre", "Inflamacion_Articular"],
+      "consecuente": "Artritis_Infecciosa"
+    },
+    {
+      "id": "R56",
+      "antecedentes": ["Artritis_Infecciosa", "Derrame_Sinovial"],
+      "consecuente": "Artritis_Purulenta"
+    }
+  ],
+  "catalogo_hechos": [
+    "Fiebre", "Tos", "Infeccion_Respiratoria", "Dificultad_Respiratoria", "Neumonia",
+    "Dolor_Muscular", "Gripe", "Dolor_Garganta", "Infeccion_Viral", "Congestion_Nasal",
+    "Resfriado_Comun", "Conjuntivitis", "Adenovirus", "Fiebre_Alta", "Erupciones_Piel",
+    "Infeccion_Exantematica", "Malestar_General", "Sarampion", "Dolor_Articulaciones",
+    "Rubeola", "Dolor_Abdominal", "Diarrea", "Nauseas", "Gastroenteritis",
+    "Gastroenteritis_Viral", "Heces_Sanguinolentas", "Disenteria", "Sed_Excesiva",
+    "Miccion_Frecuente", "Fatiga", "Poliuria_Polidipsia", "Perdida_Peso", "Hiperglucemia",
+    "Diabetes_Tipo_1", "Sobrepeso", "Diabetes_Tipo_2", "Mareos", "Debilidad",
+    "Palides", "Hipovolemia", "Taquicardia", "Shock_Hipovolemico", "Hipoxia",
+    "Insuficiencia_Respiratoria", "Cianosis", "Hipoxemia_Severa", "Dolor_Pecho",
+    "Disnea", "Insuficiencia_Cardiaca", "Edema_Periferico", "Insuficiencia_Cardiaca_Descompensada",
+    "Presion_Toraxica", "Angina_Pectoris", "Arritmia", "Sindrome_Coronario",
+    "Rigidez_Cuello", "Meningitis_Presunta", "Fotofobia", "Meningitis_Viral",
+    "Petequias", "Meningitis_Bacteriana", "Dolor_Cabeza", "Confusion",
+    "Encefalitis_Presunta", "Convulsiones", "Encefalitis", "Picor_Piel",
+    "Lesiones_Vesiculares", "Varicela", "Varicela_Complicada", "Dolor_Extremidades",
+    "Otalgia", "Supuracion_Oido", "Otitis_Media", "Hipoacusia", "Otitis_Media_Supurativa",
+    "Amigdalas_Inflamadas", "Exudado", "Faringitis", "Faringitis_Bacteriana",
+    "Fiebre_Alta", "Vomito", "Constipacion", "Obstruccion_Intestinal_Presunta",
+    "Distension_Abdominal", "Obstruccion_Intestinal", "Ictericia", "Hepatitis_Presunta",
+    "Heces_Claras", "Hepatitis_Viral", "Antecedente_Transfusion", "Hepatitis_B_o_C",
+    "Tos_Persistente", "Infeccion_Pulmonar_Cronica", "Hemoptisis", "Tuberculosis",
+    "Cavitaciones", "Tuberculosis_Cavitaria", "Sudoracion_Nocturna", "Linfadenopatia",
+    "Linfadenitis", "Supuracion", "Linfadenitis_Supurativa", "Escalofrios",
+    "Sudoracion", "Bacteremia_Presunta", "Hipotension", "Sepsis",
+    "Disfuncion_Multiorganica", "Sepsis_Severa", "Ortopnea", "Edema_Pulmonar",
+    "Cardiomegalia", "Edema_Pulmonar_Cardiogenico", "Tuberculosis_Pulmonar",
+    "Temblores", "Confusion_Mental", "Hipoglucemia", "Perdida_Conciencia",
+    "Shock_Hipoglucemico", "Espasmos_Musculares", "Epilepsia_Presunta",
+    "Crisis_Tonico_Clonica", "Inflamacion_Articular", "Artritis_Infecciosa",
+    "Derrame_Sinovial", "Artritis_Purulenta"
+  ],
+  "diagnosticos": [
+    "Neumonia", "Gripe", "Resfriado_Comun", "Adenovirus",
+    "Sarampion", "Rubeola", "Gastroenteritis_Viral", "Disenteria",
+    "Diabetes_Tipo_1", "Diabetes_Tipo_2", "Shock_Hipovolemico",
+    "Insuficiencia_Respiratoria", "Hipoxemia_Severa", "Insuficiencia_Cardiaca_Descompensada",
+    "Sindrome_Coronario", "Meningitis_Viral", "Meningitis_Bacteriana",
+    "Encefalitis", "Varicela_Complicada", "Otitis_Media_Supurativa",
+    "Faringitis_Bacteriana", "Obstruccion_Intestinal", "Hepatitis_Viral",
+    "Hepatitis_B_o_C", "Tuberculosis_Cavitaria", "Linfadenitis_Supurativa",
+    "Sepsis_Severa", "Edema_Pulmonar_Cardiogenico", "Tuberculosis_Pulmonar",
+    "Shock_Hipoglucemico", "Crisis_Tonico_Clonica", "Artritis_Purulenta"
+  ]
+}
