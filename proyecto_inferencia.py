@@ -10,7 +10,8 @@ class Regla:
         self.consecuente = consecuente
 
     def __str__(self):
-        return f"{self.id_regla}: {' AND '.join(self.antecedentes)} -> {self.consecuente}"
+        antecedentes = " AND ".join(sorted(self.antecedentes))
+        return f"{self.id_regla}: {antecedentes} -> {self.consecuente}"
 
 class MotorInferencia:
     def __init__(self, ruta_kb):
@@ -49,6 +50,15 @@ class MotorInferencia:
         self.memoria_trabajo = set(hechos_iniciales)
         traza = []
         pasos_inferencia = 0
+
+        if objetivo in self.memoria_trabajo:
+            return {
+                "encontrado": True,
+                "traza": traza,
+                "memoria_final": set(self.memoria_trabajo),
+                "pasos_inferencia": pasos_inferencia,
+                "reglas_activadas": 0
+            }
         
         # CICLO DE PUNTO FIJO
         hubo_cambios = True
@@ -71,7 +81,7 @@ class MotorInferencia:
                             return {
                                 "encontrado": True,
                                 "traza": traza,
-                                "memoria_final": self.memoria_trabajo,
+                                "memoria_final": set(self.memoria_trabajo),
                                 "pasos_inferencia": pasos_inferencia,
                                 "reglas_activadas": len(traza)
                             }
@@ -80,7 +90,7 @@ class MotorInferencia:
         return {
             "encontrado": False,
             "traza": traza,
-            "memoria_final": self.memoria_trabajo,
+            "memoria_final": set(self.memoria_trabajo),
             "pasos_inferencia": pasos_inferencia,
             "reglas_activadas": len(traza)
         }

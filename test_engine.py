@@ -4,7 +4,7 @@ Módulo de pruebas unitarias para el motor de inferencia
 Casos de prueba predefinidos para validar el sistema
 """
 
-from proyecto_inferencia import MotorInferencia, Regla
+from proyecto_inferencia import MotorInferencia
 from kb_loader import ValidadorKB
 from typing import List, Dict
 

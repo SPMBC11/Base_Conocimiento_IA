@@ -5,9 +5,8 @@ Integra todos los módulos: KB, motor de inferencia e interfaz
 """
 
 import sys
-from proyecto_inferencia import MotorInferencia
-from ui import InterfazDiagnostico, menu_interactivo
-from kb_loader import ValidadorKB, CargadorKB
+from ui import menu_interactivo
+from kb_loader import ValidadorKB
 from test_engine import CasosPrueba, validar_kb
 
 
@@ -115,7 +114,7 @@ Este sistema implementa un Motor de Inferencia basado en Forward Chaining
 COMPONENTES:
   • proyecto_inferencia.py: Motor de inferencia con clases Regla y MotorInferencia
   • base_conocimiento.json: Base de conocimiento con 56 reglas médicas
-  • ui.py: Interfaz de usuario interactiva con visualización gráfica
+  • ui.py: Interfaz de usuario interactiva por consola
   • kb_loader.py: Validador de KB con detección de ciclos y anomalías
   • test_engine.py: Suite de pruebas unitarias
   • main.py: Punto de entrada integrador
@@ -126,7 +125,7 @@ CARACTERÍSTICAS:
   ✓ Traza de inferencia detallada
   ✓ Validación completa de KB
   ✓ Interfaz interactiva y amigable
-  ✓ Visualización de árbol de inferencia (networkx + matplotlib)
+  ✓ Verificación de alcanzabilidad y ausencia de islas
   ✓ Casos de prueba predefinidos
 
 DOMINIO:
